@@ -10,10 +10,10 @@ This repository stores reusable Codex skills for academic research writing, manu
 
 Source: https://github.com/Yuan1z0825/nature-skills
 
-Pinned commit:
+Path:
 
 ```text
-555cc6f889067b83bb1e17308545f20fe21f9041
+upstream/nature-skills/
 ```
 
 This is a lightweight Nature-style skill collection. It is useful for direct task-level work, such as English polishing, figure improvement, citation support, data availability statements, paper-to-PPT conversion, literature reading, and academic search.
@@ -34,15 +34,15 @@ Installed skills include:
 
 Source: https://github.com/Boom5426/Nature-Paper-Skills
 
-Pinned commit:
+Path:
 
 ```text
-44cff42ac22a5ac4dcfb7ba01b2e81c21d689ea6
+upstream/Nature-Paper-Skills/
 ```
 
 This is a fuller manuscript production workflow. It is better suited for project-level paper development, including paper bootstrapping, claim-evidence alignment, manuscript optimization, results revision, figure planning, citation verification, submission audit, and rebuttal writing.
 
-Installed skills include:
+Installed core/research/review/optional skills include:
 
 - `paper-workflow`
 - `paper-bootstrap`
@@ -63,9 +63,7 @@ Installed skills include:
 - `reference-audit-guide`
 - `nature-portfolio-playbook`
 
-## How To Use In Codex
-
-After installing or updating skills, restart Codex so the new skills are picked up.
+## Recommended Use
 
 For a full manuscript, start with:
 
@@ -114,6 +112,16 @@ For reviewer response:
 ```text
 用 rebuttal-response 帮我组织审稿意见回复，要求逐条回应、指出修改位置、避免过度承诺。
 ```
+
+## Local Installation Note
+
+These skills should be installed under:
+
+```text
+C:\Users\dell\.codex\skills
+```
+
+After installing or updating skills, restart Codex so the new skills are picked up.
 
 ## Long-Term Plan
 
