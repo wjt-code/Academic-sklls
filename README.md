@@ -1,8 +1,8 @@
 # Academic Skills
 
-This repository stores reusable Codex skills for academic research writing, manuscript revision, figure planning, citation checking, rebuttal preparation, and long-term research workflow construction.
+This repository stores reusable Codex skills for academic research writing, manuscript revision, figure planning, citation checking, rebuttal preparation, batch literature extraction, and long-term research workflow construction.
 
-本仓库用于保存和管理适合科研写作与论文生产流程的 Codex skills。当前重点面向 SCI 论文、综述、基金申请、图件表达、引用核查、数据可用性说明和返修回复。
+本仓库用于保存和管理适合科研写作、文献精读、证据链整理和论文生产流程的 Codex skills。当前重点面向 SCI 论文、综述、基金申请、图件表达、引用核查、数据可用性说明、返修回复和批量文献结构化抽取。
 
 ## Included Skill Sets
 
@@ -42,7 +42,7 @@ upstream/Nature-Paper-Skills/
 
 This is a fuller manuscript production workflow. It is better suited for project-level paper development, including paper bootstrapping, claim-evidence alignment, manuscript optimization, results revision, figure planning, citation verification, submission audit, and rebuttal writing.
 
-Installed core/research/review/optional skills include:
+Installed skills include:
 
 - `paper-workflow`
 - `paper-bootstrap`
@@ -62,6 +62,38 @@ Installed core/research/review/optional skills include:
 - `conference-paper-writing`
 - `reference-audit-guide`
 - `nature-portfolio-playbook`
+
+### 3. Literature Extraction Skills
+
+Sources:
+
+- https://github.com/brunoasm/my_claude_skills
+- https://github.com/kesslerio/MinerU-PDF-parser-openclaw-skill
+
+Path:
+
+```text
+upstream/literature-extraction/
+```
+
+This group is for batch PDF processing and accurate structured extraction from scientific literature.
+
+Installed skills include:
+
+- `extract_from_pdfs`
+- `mineru-pdf-parser`
+
+Recommended use:
+
+```text
+先用 mineru-pdf-parser 把 PDF 转成结构化 Markdown，再用 extract_from_pdfs 提取文献证据表。
+```
+
+For Quaternary geology, use a stable extraction schema:
+
+```text
+用 extract_from_pdfs 批量精读这个文件夹中的 PDF，提取题名、作者、年份、DOI、研究区、研究问题、样品类型、测年方法、10Be/26Al 年代、误差、地貌证据、古气候解释和主要不确定性。不要编造缺失信息；不确定字段标记为 uncertain。
+```
 
 ## Recommended Use
 
@@ -132,11 +164,13 @@ skills/
   upstream/
     nature-skills/
     Nature-Paper-Skills/
+    literature-extraction/
   custom/
     quaternary-glacier-writing/
     cosmogenic-nuclide-review/
     landslide-chronology-analysis/
     glacial-geomorphology-figure/
+    quaternary-batch-paper-extractor/
 ```
 
 The upstream folders preserve the original public projects. The future `custom/` folder can store research-field-specific skills for Quaternary glaciation, Tibetan Plateau paleoglacier evolution, 10Be/26Al exposure dating, basal thermal regime analysis, paleolandslide chronology, slope stability, and paleoclimate reconstruction.
